@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "QuietWave \u2014 Offline Focus Soundscape Mixer",
+  "version": "1.0.0",
+  "description": "Mix procedural rain, brown noise, ocean, and ambient focus hum offline with auto-ducking.",
+  "permissions": [
+    "offscreen",
+    "storage",
+    "alarms",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "QuietWave"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
