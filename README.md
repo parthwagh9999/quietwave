@@ -6,6 +6,16 @@
 
 ![QuietWave Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Offline Ambient Mixer | 2. Scene Presets Playing |
+| :---: | :---: |
+| ![1. Offline Ambient Mixer](docs/01-overview.png)<br>_Zero-download Web Audio API procedural soundscapes._ | ![2. Scene Presets Playing](docs/02-action.png)<br>_Active playback across Brown Noise, Rain, Ocean, and Drone sliders._ |
+
+| 3. Custom Mix & Sleep Timer | 4. Clean Mute / Pause |
+| :---: | :---: |
+| ![3. Custom Mix & Sleep Timer](docs/03-controls.png)<br>_Auto-duck for active video/audio tabs and timed fade-out._ | ![4. Clean Mute / Pause](docs/04-result.png)<br>_Instant stop and timer clear without background residue._ |
+
 ## Overview
 Mix procedural rain, brown noise, ocean, and ambient focus hum offline with auto-ducking. Built using `Toolbar Action Popup, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -52,6 +62,10 @@ background.js
 manifest.json
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
